@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+# [5.0.2](https://github.com/sapphiredev/pieces/compare/v5.0.1...v5.0.2) - (2026-12-05)
+
+## 🐛 Bug Fixes
+
+- Bump sapphire utilities ([39419e2](https://github.com/sapphiredev/pieces/commit/39419e29adc53a805e8d3bc2bc5e2717337331e2))
+
 # [5.0.1](https://github.com/sapphiredev/pieces/compare/v5.0.0...v5.0.1) - (2026-11-20)
 
 ## 🏠 Refactor
