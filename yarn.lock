@@ -1326,9 +1326,9 @@ __metadata:
     "@typescript-eslint/eslint-plugin": "npm:^8.74.0"
     "@typescript-eslint/parser": "npm:^8.74.0"
     "@vitest/coverage-v8": "npm:^5.1.2"
-    cz-conventional-changelog: "npm:^5.0.0"
+    cz-conventional-changelog: "npm:^5.0.1"
     eslint: "npm:^10.16.0"
-    lint-staged: "npm:^17.6.3"
+    lint-staged: "npm:^17.7.0"
     prettier: "npm:^3.10.2"
     rimraf: "npm:^6.1.4"
     tsdown: "npm:^0.23.8"
@@ -3330,9 +3330,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cz-conventional-changelog@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "cz-conventional-changelog@npm:5.0.0"
+"cz-conventional-changelog@npm:^5.0.1":
+  version: 5.0.1
+  resolution: "cz-conventional-changelog@npm:5.0.1"
   dependencies:
     "@commitlint/load": "npm:^21.3.0"
     commitizen: "npm:^4.3.2 || ^5.0.0"
@@ -3341,7 +3341,7 @@ __metadata:
   dependenciesMeta:
     "@commitlint/load":
       optional: true
-  checksum: 10/428dcccf812edb77c2e9a06cebd12746d36660b90bcf9950d00ffb36475077788157b40234a3cf2af08a3c3a154ecaf53341a1e382d6cc55c965ae0a51d8bb2a
+  checksum: 10/f1094f07b873f83d67e4f7386319feecb3d64ba28a49bf03d8c3d7b1bdc52078f3b98b8a4b8f0d770ccdefd7143aba0095a57bee353292da8b03ddb66f613cef
   languageName: node
   linkType: hard
 
@@ -6418,9 +6418,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lint-staged@npm:^17.6.3":
-  version: 17.6.3
-  resolution: "lint-staged@npm:17.6.3"
+"lint-staged@npm:^17.7.0":
+  version: 17.7.0
+  resolution: "lint-staged@npm:17.7.0"
   dependencies:
     picomatch: "npm:^4.0.7"
     string-argv: "npm:^0.4.0"
@@ -6431,7 +6431,7 @@ __metadata:
       optional: true
   bin:
     lint-staged: bin/lint-staged.js
-  checksum: 10/43b36caeabd82ac466fa205e94abb6f499a625f63230425ced496deb8f3a766a96dcfb4407585f69e5d11b7440bb14c4626ade696eac196c3dde473632a77412
+  checksum: 10/cfc3866097566e8a1812859cdc63cee1d13d4e51715bb9153ee2767a5967045db812d8c838faf415a5c81cbc9907f6c8fca5fbfe79cd38d57c3403c49214f4b9
   languageName: node
   linkType: hard
 
