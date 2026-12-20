@@ -1589,7 +1589,7 @@ __metadata:
     lint-staged: "npm:^17.7.0"
     prettier: "npm:^3.10.3"
     rimraf: "npm:^6.1.5"
-    tsdown: "npm:^0.23.10"
+    tsdown: "npm:^0.23.11"
     typescript: "npm:~6.0.3"
     vite: "npm:^8.4.4"
     vitest: "npm:^5.1.2"
@@ -7637,9 +7637,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown-plugin-dts@npm:^0.31.0":
-  version: 0.31.2
-  resolution: "rolldown-plugin-dts@npm:0.31.2"
+"rolldown-plugin-dts@npm:^0.31.3":
+  version: 0.31.3
+  resolution: "rolldown-plugin-dts@npm:0.31.3"
   dependencies:
     get-tsconfig: "npm:5.0.0-beta.7"
     obug: "npm:^3.0.0"
@@ -7648,8 +7648,8 @@ __metadata:
     "@volar/typescript": ~2.4.0
     "@vue/language-core": ^3.2.0
     rolldown: ^1.5.0
-    tsrs: "*"
-    typescript: ^5.0.0 || ^6.0.0 || ~7.0.0 || ~7.1.0-0 || ~7.1.1-0
+    tsrs: ~7.1.0
+    typescript: ^5.0.0 || ^6.0.0 || ~7.0.0 || ~7.1.0
     vue-tsc: ^3.2.0
   peerDependenciesMeta:
     "@volar/typescript":
@@ -7662,11 +7662,11 @@ __metadata:
       optional: true
     vue-tsc:
       optional: true
-  checksum: 10/401f1acdfa1aa118cfe97e6de3234837afe0798c4f17b035119393dcb5c4316881e101b6c0e8424dabde5bfd9b528801148cbc8c208bc0eb1c6c0aaff11a4255
+  checksum: 10/d65d227d65f8492ef15e82398d29b67770aa6be27bbd8cc7c9222b2a39f7a51691b3abb0316ac87b0845a1f3b01219fcd9f1c5262fe53fe2d51a72a777f628f7
   languageName: node
   linkType: hard
 
-"rolldown@npm:~1.5.0":
+"rolldown@npm:~1.5.0, rolldown@npm:~1.5.1":
   version: 1.5.1
   resolution: "rolldown@npm:1.5.1"
   dependencies:
@@ -8354,9 +8354,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tsdown@npm:^0.23.10":
-  version: 0.23.10
-  resolution: "tsdown@npm:0.23.10"
+"tsdown@npm:^0.23.11":
+  version: 0.23.11
+  resolution: "tsdown@npm:0.23.11"
   dependencies:
     cac: "npm:^7.1.1"
     defu: "npm:^6.1.7"
@@ -8365,8 +8365,8 @@ __metadata:
     import-without-cache: "npm:^0.4.1"
     obug: "npm:^3.0.0"
     picomatch: "npm:^4.0.7"
-    rolldown: "npm:~1.5.0"
-    rolldown-plugin-dts: "npm:^0.31.0"
+    rolldown: "npm:~1.5.1"
+    rolldown-plugin-dts: "npm:^0.31.3"
     tinyexec: "npm:^1.5.1"
     tinyglobby: "npm:^0.2.17"
     tinyps: "npm:^0.5.2"
@@ -8374,8 +8374,8 @@ __metadata:
     verkit: "npm:^0.5.0"
   peerDependencies:
     "@arethetypeswrong/core": ^0.18.1
-    "@tsdown/css": 0.23.10
-    "@tsdown/exe": 0.23.10
+    "@tsdown/css": 0.23.11
+    "@tsdown/exe": 0.23.11
     "@vitejs/devtools": "*"
     publint: ^0.3.8
     tsx: "*"
@@ -8403,7 +8403,7 @@ __metadata:
       optional: true
   bin:
     tsdown: ./dist/run.mjs
-  checksum: 10/eadd0273a0eb10c2150c821ffaa12cdccac5fbfbce6056d8855da8fd017702265a974898ee740188281874cbee22b7206a1bcc9f66b64ea5e01c09e640874893
+  checksum: 10/ef2c862cdc684be6d7ef8d6ee63c7e0df1f4ec1df528d84dd191b4db263617c54aabb088b2b60bbe489dc049e0c92cc1df5c841092c6cf03fc88fba5c1ec0ace
   languageName: node
   linkType: hard
 

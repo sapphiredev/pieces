@@ -45,7 +45,7 @@
 		"lint-staged": "^17.7.0",
 		"prettier": "^3.10.3",
 		"rimraf": "^6.1.5",
-		"tsdown": "^0.23.10",
+		"tsdown": "^0.23.11",
 		"typescript": "~6.0.3",
 		"vite": "^8.4.4",
 		"vitest": "^5.1.2"
